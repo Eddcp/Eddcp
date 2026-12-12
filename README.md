@@ -14,61 +14,64 @@ I talk about technology — and politics too. 🇧🇷 Content is in **PT-BR onl
   <tr>
     <td align="center" width="96">
       <img alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" /><br />
-      <sub>Java</sub>
+      Java
     </td>
     <td align="center" width="96">
       <img alt="Spring" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" height="40" /><br />
-      <sub>Spring</sub>
+      Spring
     </td>
     <td align="center" width="96">
       <img alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" /><br />
-      <sub>JavaScript</sub>
+      JavaScript
     </td>
     <td align="center" width="96">
       <img alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" /><br />
-      <sub>TypeScript</sub>
+      TypeScript
     </td>
     <td align="center" width="96">
       <img alt="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" /><br />
-      <sub>React</sub>
+      React
     </td>
     <td align="center" width="96">
       <img alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" /><br />
-      <sub>Docker</sub>
+      Docker
     </td>
     <td align="center" width="96">
       <img alt="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-plain.svg" width="40" height="40" /><br />
-      <sub>Node.js</sub>
+      Node.js
     </td>
   </tr>
   <tr>
     <td align="center" width="96">
-      <img alt="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="40" height="40" /><br />
-      <sub>AWS</sub>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/aws-dark.svg" />
+        <img alt="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="40" height="40" />
+      </picture><br />
+      AWS
     </td>
     <td align="center" width="96">
       <img alt="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" width="40" height="40" /><br />
-      <sub>PostgreSQL</sub>
+      PostgreSQL
     </td>
     <td align="center" width="96">
       <img alt="Kubernetes" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="40" height="40" /><br />
-      <sub>Kubernetes</sub>
+      Kubernetes
     </td>
     <td align="center" width="96">
       <img alt="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" /><br />
-      <sub>HTML5</sub>
+      HTML5
     </td>
     <td align="center" width="96">
       <img alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" /><br />
-      <sub>CSS3</sub>
+      CSS3
     </td>
     <td align="center" width="96">
       <img alt="Claude" src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" /><br />
-      <sub>Claude</sub>
+      Claude
     </td>
     <td align="center" width="96">
       <img alt="Agentic AI" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f916.svg" width="40" height="40" /><br />
-      <sub>Agentic AI</sub>
+      Agentic AI
     </td>
   </tr>
 </table>
