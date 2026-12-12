@@ -2,6 +2,11 @@
 
 ![blade-runner-2049](https://user-images.githubusercontent.com/7611091/166110539-4bd56a7f-5043-47dd-8a08-479cd58f5a8d.gif)
 
+## About me
+🌐 **Site:** [edupaivadev.com](https://edupaivadev.com) · 📺 **YouTube:** [edupaivadev](https://www.youtube.com/channel/UCIe4WDJL1aE3yUZbo89TIAg)
+
+I talk about technology — and politics too. 🇧🇷 Content is in **PT-BR only** for now; English is a future feature.
+
 ## Tech Stack
 > These are some of the technologies and tools that I work with
 
@@ -39,7 +44,7 @@
         <p><small>NodeJS</small></p>
     </td>
     <td align="center">
-        <img alt="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" />
+        <img alt="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="50" />
         <p><small>AWS</small></p>
     </td>
     <td align="center">
@@ -57,6 +62,16 @@
     <td align="center">
         <img alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50" />
         <p><small>CSS3</small></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+        <img alt="Claude" src="https://cdn.simpleicons.org/claude/D97757" width="50" />
+        <p><small>Claude</small></p>
+    </td>
+    <td align="center">
+        <img alt="Agentic AI" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f916.svg" width="50" />
+        <p><small>Agentic AI Development</small></p>
     </td>
   </tr>
 </table>
