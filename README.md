@@ -10,71 +10,22 @@ I talk about technology — and politics too. 🇧🇷 Content is in **PT-BR onl
 ## Tech Stack
 > These are some of the technologies and tools that I work with
 
-<table>
-  <tr>
-    <td align="center">
-      <img alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" />
-      <p><small>Java</small></p>
-    </td>
-    <td align="center">
-       <img alt="Spring" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="50" />
-       <p><small>Spring</small></p>
-    </td>
-    <td align="center">
-      <img alt="Javascript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" />
-      <p><small>Javascript</small></p>
-    </td>
-    <td align="center">
-      <img alt="Typescript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="50" />
-      <p><small>Typescript</small></p>
-    </td>
-    <td align="center">
-      <img alt="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="50" />
-      <p><small>React</small></p>
-    </td>
-    <td align="center">
-      <img alt="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="50" />
-      <p><small>Docker</small></p>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center">
-        <img alt="NodeJS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-plain.svg" width="50" />
-        <p><small>NodeJS</small></p>
-    </td>
-    <td align="center">
-        <img alt="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="50" />
-        <p><small>AWS</small></p>
-    </td>
-    <td align="center">
-        <img alt="Postgres" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" width="50" />
-        <p><small>Postgres</small></p>
-    </td>
-    <td align="center">
-        <img alt="Kubernetes" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="50" />
-        <p><small>Kubernetes</small></p>
-    </td>
-    <td align="center">
-        <img alt="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50" />
-        <p><small>HTML5</small></p>
-    </td>
-    <td align="center">
-        <img alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50" />
-        <p><small>CSS3</small></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-        <img alt="Claude" src="https://cdn.simpleicons.org/claude/D97757" width="50" />
-        <p><small>Claude</small></p>
-    </td>
-    <td align="center">
-        <img alt="Agentic AI" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f916.svg" width="50" />
-        <p><small>Agentic AI Development</small></p>
-    </td>
-  </tr>
-</table>
+<p align="left">
+  <img alt="Java" title="Java" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" />&nbsp;
+  <img alt="Spring" title="Spring" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" height="40" />&nbsp;
+  <img alt="JavaScript" title="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" />&nbsp;
+  <img alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" />&nbsp;
+  <img alt="React" title="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" />&nbsp;
+  <img alt="Docker" title="Docker" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40" />&nbsp;
+  <img alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-plain.svg" width="40" height="40" />&nbsp;
+  <img alt="AWS" title="AWS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" width="40" height="40" />&nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" width="40" height="40" />&nbsp;
+  <img alt="Kubernetes" title="Kubernetes" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" width="40" height="40" />&nbsp;
+  <img alt="HTML5" title="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" />&nbsp;
+  <img alt="CSS3" title="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" />&nbsp;
+  <img alt="Claude" title="Claude" src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" />&nbsp;
+  <img alt="Agentic AI Development" title="Agentic AI Development" src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/1f916.svg" width="40" height="40" />&nbsp;
+</p>
 
 <!--
 **Eddcp/Eddcp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
